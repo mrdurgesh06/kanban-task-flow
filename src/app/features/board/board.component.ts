@@ -277,7 +277,7 @@ import { ModalComponent } from '../../shared/modal/modal.component';
       overflow-y: hidden;
       flex: 1;
       padding-bottom: 16px;
-      align-items: flex-start;
+      align-items: stretch;
     }
 
     /* Kanban Column */
@@ -289,7 +289,7 @@ import { ModalComponent } from '../../shared/modal/modal.component';
       border: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      max-height: 100%;
+      height: 100%;
       flex-shrink: 0;
     }
 

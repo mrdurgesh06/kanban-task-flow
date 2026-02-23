@@ -19,7 +19,7 @@ import { AuthService } from '../../../core/services/auth.service';
               <rect x="14" y="14" width="7" height="7" rx="2" fill="white" opacity="0.5"/>
             </svg>
           </div>
-          <span class="auth-brand-name">TaskFlow</span>
+          <span class="auth-brand-name">Kanban Task Flow</span>
         </div>
         <h2 class="auth-heading">Welcome back 👋</h2>
         <p class="auth-sub">Sign in to your workspace</p>

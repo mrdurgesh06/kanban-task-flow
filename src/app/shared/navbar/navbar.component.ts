@@ -19,9 +19,8 @@ import { ThemeService } from '../../core/services/theme.service';
               <rect x="14" y="14" width="7" height="7" rx="2" fill="white" opacity="0.5"/>
             </svg>
           </div>
-          <span class="brand-name">TaskFlow</span>
+          <span class="brand-name">KanbanTask Flow</span>
         </a>
-
         <div class="navbar-actions">
           @if (isLoggedIn()) {
             <a routerLink="/dashboard" routerLinkActive="active" class="nav-link">

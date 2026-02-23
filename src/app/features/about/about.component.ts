@@ -17,7 +17,7 @@ import { RouterLink } from '@angular/router';
           </svg>
         </div>
         <div>
-          <h1 class="about-title">TaskFlow</h1>
+          <h1 class="about-title">KanbanTask Flow</h1>
           <p class="about-version">Team Collaboration Kanban Board v1.0</p>
         </div>
       </div>
@@ -29,12 +29,12 @@ import { RouterLink } from '@angular/router';
             <span class="section-icon">📋</span> About the Project
           </h2>
           <p class="about-text">
-            TaskFlow is a modern, production-ready team collaboration tool built with Angular 19.
+            Kanban Task Flow is a modern, production-ready team collaboration tool built with Angular 19.
             It provides a powerful drag-and-drop Kanban board experience with real-time analytics,
             secure authentication, and a beautiful, responsive UI.
           </p>
           <p class="about-text">
-            Designed for teams of all sizes, TaskFlow helps you visualize work, limit work-in-progress,
+            Designed for teams of all sizes, Kanban Task Flow helps you visualize work, limit work-in-progress,
             and maximize efficiency. Every task can be assigned, prioritized, and tracked through
             customizable columns.
           </p>

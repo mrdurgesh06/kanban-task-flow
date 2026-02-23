@@ -25,7 +25,7 @@ function passwordMatch(control: AbstractControl) {
               <rect x="14" y="14" width="7" height="7" rx="2" fill="white" opacity="0.5"/>
             </svg>
           </div>
-          <span class="auth-brand-name">TaskFlow</span>
+          <span class="auth-brand-name">Kanban Task Flow</span>
         </div>
         <h2 class="auth-heading">Create your account 🚀</h2>
         <p class="auth-sub">Start organizing your work for free</p>

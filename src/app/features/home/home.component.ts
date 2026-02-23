@@ -22,7 +22,7 @@ import { AuthService } from '../../core/services/auth.service';
             <span class="gradient-text">Boost Your Productivity.</span>
           </h1>
           <p class="hero-desc">
-            TaskFlow helps teams manage tasks with a powerful drag-and-drop Kanban board,
+            Kanban Task Flow helps teams manage tasks with a powerful drag-and-drop Kanban board,
             analytics dashboard, and smart assignment system.
           </p>
           <div class="hero-actions">
@@ -47,7 +47,7 @@ import { AuthService } from '../../core/services/auth.service';
               <div class="preview-dot red"></div>
               <div class="preview-dot yellow"></div>
               <div class="preview-dot green"></div>
-              <span class="preview-title">TaskFlow Board</span>
+              <span class="preview-title">Kanban Task Flow Board</span>
             </div>
             <div class="preview-board">
               <div class="preview-col">
@@ -116,7 +116,7 @@ import { AuthService } from '../../core/services/auth.service';
     <section class="section features-section">
       <div class="section-inner">
         <div class="section-badge">Why Choose Us</div>
-        <h2 class="section-heading">Why Choose TaskFlow?</h2>
+        <h2 class="section-heading">Why Choose Kanban Task Flow?</h2>
         <p class="section-sub">Everything your team needs to stay organized and productive.</p>
         <div class="features-grid">
           <div class="feature-card">
@@ -270,8 +270,8 @@ import { AuthService } from '../../core/services/auth.service';
     <!-- CTA -->
     <section class="cta-section">
       <div class="cta-inner">
-        <h2>Ready to organize your workflow?</h2>
-        <p>Join thousands of teams already using TaskFlow to get more done.</p>
+        <h2>Ready to organize your work flow?</h2>
+        <p>Join thousands of teams already using Kanban Task Flow to get more done.</p>
         <a routerLink="/signup" class="btn btn-lg cta-btn">
           🎉 Create Free Account
         </a>
