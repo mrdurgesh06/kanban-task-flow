@@ -1,0 +1,12 @@
+# Angular
+node_modules/
+.angular/
+dist/
+coverage/
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
